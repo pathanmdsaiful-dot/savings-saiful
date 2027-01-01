@@ -1,0 +1,6 @@
+{
+  "name": "Daily Savings – 365 Days Challenge",
+  "description": "A personal 365-day daily savings challenge tracker with Google Sign-In and private Google Drive cloud storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
